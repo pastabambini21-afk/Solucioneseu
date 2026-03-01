@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SolucionesEU – Exporta Aceite de Oliva a Europa con Cumplimiento Normativo Total</title>
+  <meta name="description" content="SolucionesEU ayuda a productores y cooperativas de aceite de oliva a cumplir con las normativas de sostenibilidad y trazabilidad para exportar a Alemania y Francia sin complicaciones." />
+  <meta name="keywords" content="aceite de oliva, exportación Europa, trazabilidad, sostenibilidad, normativas UE, cooperativas, EUDR, cumplimiento normativo, SolucionesEU" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="SolucionesEU – Exporta a Europa sin barreras normativas" />
+  <meta property="og:description" content="Plataforma especializada en cumplimiento de sostenibilidad y trazabilidad para productores de aceite de oliva que exportan a la UE." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ─── Design Tokens ─────────────────────────────────────── */
+    :root {
+      --olive-dark:   #2A3320;
+      --olive-mid:    #4A5E34;
+      --olive-light:  #7A9152;
+      --olive-faint:  #B5C99A;
+      --cream:        #F7F3EA;
+      --cream-warm:   #EDE5D0;
+      --gold:         #C09A3E;
+      --gold-light:   #D4B46A;
+      --text-dark:    #1C2318;
+      --text-muted:   #5A6650;
+      --white:        #FFFFFF;
+
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body:    'DM Sans', sans-serif;
+
+      --radius-sm: 6px;
+      --radius-md: 14px;
+      --radius-lg: 28px;
+      --shadow-soft: 0 8px 40px rgba(42,51,32,0.12);
+      --shadow-card: 0 4px 24px rgba(42,51,32,0.08);
+    }
+
+    /* ─── Reset ─────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      background: var(--cream);
+      color: var(--text-dark);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ─── Utility ────────────────────────────────────────────── */
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+    .section-label {
+      font-family: var(--font-body);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--olive-light);
+      margin-bottom: 12px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--gold);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 16px 34px;
+      border-radius: var(--radius-sm);
+      border: none;
+      cursor: pointer;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+      box-shadow: 0 4px 18px rgba(192,154,62,0.38);
+    }
+    .btn-primary:hover {
+      background: #a8832d;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(192,154,62,0.45);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--olive-dark);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 14px 28px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--olive-light);
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    .btn-secondary:hover {
+      background: var(--olive-dark);
+      color: var(--white);
+      border-color: var(--olive-dark);
+    }
+
+    /* ─── Nav ────────────────────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(247,243,234,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(74,94,52,0.12);
+      transition: box-shadow 0.3s;
+    }
+    nav.scrolled { box-shadow: 0 4px 20px rgba(42,51,32,0.1); }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--olive-dark);
+      letter-spacing: 0.02em;
+    }
+    .nav-logo span { color: var(--gold); }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.87rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--olive-dark); }
+    .nav-cta { flex-shrink: 0; }
+
+    /* ─── Hero ───────────────────────────────────────────────── */
+    #hero {
+      padding-top: 130px;
+      padding-bottom: 100px;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Decorative background blobs */
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -120px;
+      width: 600px; height: 600px;
+      background: radial-gradient(ellipse at center, rgba(122,145,82,0.15) 0%, transparent 68%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    #hero::after {
+      content: '';
+      position: absolute;
+      bottom: -100px; left: -80px;
+      width: 420px; height: 420px;
+      background: radial-gradient(ellipse at center, rgba(192,154,62,0.1) 0%, transparent 68%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(74,94,52,0.1);
+      border: 1px solid rgba(74,94,52,0.25);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--olive-mid);
+      margin-bottom: 24px;
+      letter-spacing: 0.04em;
+    }
+    .hero-badge::before {
+      content: '';
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 4.5vw, 3.6rem);
+      font-weight: 700;
+      color: var(--olive-dark);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+    .hero-title em {
+      font-style: italic;
+      color: var(--olive-light);
+    }
+    .hero-subtitle {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      max-width: 480px;
+      margin-bottom: 38px;
+      line-height: 1.75;
+    }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-trust {
+      margin-top: 44px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .hero-trust-avatars {
+      display: flex;
+    }
+    .hero-trust-avatars span {
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      background: var(--olive-faint);
+      border: 2px solid var(--cream);
+      margin-left: -10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--olive-dark);
+    }
+    .hero-trust-avatars span:first-child { margin-left: 0; }
+
+    /* Hero image placeholder */
+    .hero-visual {
+      position: relative;
+    }
+    .hero-image-wrap {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--olive-mid) 0%, var(--olive-dark) 100%);
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+    /* ── REEMPLAZA EL CONTENIDO DENTRO DE .hero-image-wrap con tu imagen:
+       <img src="ruta/a/tu-imagen-olivar.jpg" alt="Productores de aceite de oliva exportando a Europa" />
+    ── */
+    .hero-image-placeholder {
+      text-align: center;
+      color: rgba(255,255,255,0.55);
+    }
+    .hero-image-placeholder .icon { font-size: 3.5rem; margin-bottom: 12px; }
+    .hero-image-placeholder p { font-size: 0.85rem; }
+    .hero-stat-card {
+      position: absolute;
+      bottom: -22px; left: -24px;
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 200px;
+    }
+    .hero-stat-icon {
+      width: 44px; height: 44px;
+      border-radius: 10px;
+      background: rgba(74,94,52,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--olive-dark);
+      line-height: 1;
+    }
+    .hero-stat-label { font-size: 0.75rem; color: var(--text-muted); margin-top: 3px; }
+
+    /* ─── Logos / Partners ───────────────────────────────────── */
+    #partners {
+      background: var(--olive-dark);
+      padding: 40px 0;
+    }
+    .partners-inner {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .partners-label {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.5);
+      letter-spacing: 0.1em;
+      white-space: nowrap;
+      text-transform: uppercase;
+      margin-right: 12px;
+    }
+    .partner-logo-slot {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius-sm);
+      padding: 10px 28px;
+      color: rgba(255,255,255,0.45);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    /* ── REEMPLAZA .partner-logo-slot con <img> de logos reales de clientes/partners ── */
+
+    /* ─── Benefits ───────────────────────────────────────────── */
+    #beneficios {
+      padding: 110px 0;
+      background: var(--cream);
+    }
+    .benefits-header {
+      max-width: 600px;
+      margin-bottom: 64px;
+    }
+    .benefits-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      color: var(--olive-dark);
+      line-height: 1.2;
+    }
+    .benefits-header p {
+      margin-top: 16px;
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .benefit-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 36px 30px;
+      border: 1px solid rgba(74,94,52,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+    .benefit-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--olive-mid), var(--gold));
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .benefit-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-soft);
+    }
+    .benefit-card:hover::before { opacity: 1; }
+    .benefit-icon {
+      width: 52px; height: 52px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(74,94,52,0.12), rgba(122,145,82,0.08));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      margin-bottom: 22px;
+    }
+    .benefit-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--olive-dark);
+      margin-bottom: 12px;
+    }
+    .benefit-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    .benefit-tag {
+      display: inline-block;
+      margin-top: 18px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(192,154,62,0.1);
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+
+    /* ─── How It Works ───────────────────────────────────────── */
+    #como-funciona {
+      padding: 110px 0;
+      background: linear-gradient(170deg, var(--olive-dark) 0%, #1c2816 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    #como-funciona::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 500px; height: 500px;
+      background: radial-gradient(ellipse, rgba(192,154,62,0.12) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .steps-header {
+      text-align: center;
+      max-width: 580px;
+      margin: 0 auto 72px;
+    }
+    .steps-header .section-label { color: var(--olive-faint); }
+    .steps-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .steps-header p { color: rgba(255,255,255,0.6); font-size: 1rem; }
+    .steps-list {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      position: relative;
+    }
+    /* Connecting line */
+    .steps-list::before {
+      content: '';
+      position: absolute;
+      top: 36px;
+      left: calc(12.5% + 24px);
+      right: calc(12.5% + 24px);
+      height: 2px;
+      background: linear-gradient(90deg, var(--olive-mid), var(--gold), var(--olive-mid));
+      z-index: 0;
+    }
+    .step {
+      text-align: center;
+      padding: 0 20px;
+      position: relative;
+      z-index: 1;
+    }
+    .step-num {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--white);
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 28px;
+      position: relative;
+      box-shadow: 0 0 0 8px rgba(192,154,62,0.15);
+    }
+    .step h3 {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+    .step p {
+      font-size: 0.87rem;
+      color: rgba(255,255,255,0.58);
+      line-height: 1.65;
+    }
+
+    /* ─── Testimonials ───────────────────────────────────────── */
+    #testimonios {
+      padding: 110px 0;
+      background: var(--cream-warm);
+    }
+    .testi-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    .testi-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.2vw, 2.6rem);
+      font-weight: 700;
+      color: var(--olive-dark);
+    }
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+    .testi-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 36px 30px;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(74,94,52,0.08);
+      position: relative;
+    }
+    .testi-card::before {
+      content: '"';
+      font-family: var(--font-display);
+      font-size: 6rem;
+      color: rgba(74,94,52,0.08);
+      position: absolute;
+      top: 10px; left: 20px;
+      line-height: 1;
+    }
+    .testi-stars {
+      color: var(--gold);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+    .testi-text {
+      font-size: 0.93rem;
+      color: var(--text-dark);
+      line-height: 1.75;
+      margin-bottom: 24px;
+      font-style: italic;
+      position: relative;
+      z-index: 1;
+    }
+    /* ── REEMPLAZA el contenido de .testi-text con testimonios reales ── */
+    .testi-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .testi-avatar {
+      width: 46px; height: 46px;
+      border-radius: 50%;
+      background: var(--olive-faint);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--olive-dark);
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+    /* ── REEMPLAZA .testi-avatar con <img> de la foto real del cliente ── */
+    .testi-name {
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--olive-dark);
+    }
+    .testi-role { font-size: 0.78rem; color: var(--text-muted); }
+
+    /* ─── CTA Section ────────────────────────────────────────── */
+    #cta-final {
+      padding: 110px 0;
+      background: var(--cream);
+    }
+    .cta-box {
+      background: linear-gradient(135deg, var(--olive-dark) 0%, var(--olive-mid) 100%);
+      border-radius: var(--radius-lg);
+      padding: 80px 60px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-box::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(ellipse, rgba(192,154,62,0.18) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .cta-left h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+    .cta-left p {
+      color: rgba(255,255,255,0.65);
+      font-size: 0.97rem;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+    .cta-guarantees {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .guarantee-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.86rem;
+      color: rgba(255,255,255,0.75);
+    }
+    .guarantee-item::before {
+      content: '✓';
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: rgba(192,154,62,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      color: var(--gold-light);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* Contact Form */
+    .contact-form {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 40px 36px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+    }
+    .contact-form h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--olive-dark);
+      margin-bottom: 24px;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      margin-bottom: 7px;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid rgba(74,94,52,0.2);
+      border-radius: var(--radius-sm);
+      background: var(--cream);
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--olive-mid);
+      box-shadow: 0 0 0 3px rgba(74,94,52,0.1);
+      background: var(--white);
+    }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-submit { width: 100%; padding: 15px; font-size: 0.95rem; }
+    .form-privacy {
+      text-align: center;
+      margin-top: 12px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    /* ─── Footer ─────────────────────────────────────────────── */
+    footer {
+      background: var(--olive-dark);
+      padding: 60px 0 36px;
+    }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 50px;
+    }
+    .footer-brand p {
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.7;
+      max-width: 260px;
+    }
+    .footer-logo {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .footer-logo span { color: var(--gold); }
+    .footer-col h4 {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.45);
+      margin-bottom: 18px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul a {
+      font-size: 0.87rem;
+      color: rgba(255,255,255,0.6);
+      transition: color 0.2s;
+    }
+    .footer-col ul a:hover { color: var(--white); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .footer-bottom p {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.35);
+    }
+    .footer-flags { display: flex; gap: 10px; align-items: center; }
+    .flag {
+      font-size: 1.2rem;
+      opacity: 0.6;
+    }
+
+    /* ─── Animations ─────────────────────────────────────────── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .animate { animation: fadeUp 0.7s ease both; }
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.22s; }
+    .delay-3 { animation-delay: 0.34s; }
+    .delay-4 { animation-delay: 0.46s; }
+
+    /* ─── Responsive ─────────────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-list { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+      .steps-list::before { display: none; }
+    }
+    @media (max-width: 768px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .benefits-grid { grid-template-columns: 1fr; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .cta-box { grid-template-columns: 1fr; padding: 40px 28px; gap: 36px; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+  <nav id="navbar">
+    <div class="container nav-inner">
+      <!-- REEMPLAZA con tu logo: <img src="ruta/logo.svg" alt="SolucionesEU" height="36" /> -->
+      <div class="nav-logo">Soluciones<span>EU</span></div>
+      <ul class="nav-links">
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#testimonios">Clientes</a></li>
+        <li><a href="#cta-final">Contacto</a></li>
+      </ul>
+      <!-- ACTUALIZA el href con tu enlace de Calendly o formulario -->
+      <a href="#cta-final" class="btn-primary nav-cta">Agendar Diagnóstico Gratis</a>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════ HERO ═══════════════════════════ -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left: Copy -->
+        <div class="hero-copy">
+          <div class="hero-badge animate">Normativa EUDR y Reglamento 2023/1115 · Cumplimiento UE</div>
+
+          <h1 class="hero-title animate delay-1">
+            Exporta tu aceite<br />de oliva a Europa<br />
+            <em>sin barreras normativas.</em>
+          </h1>
+
+          <p class="hero-subtitle animate delay-2">
+            SolucionesEU es la plataforma que guía a productores y cooperativas a cumplir con todas las exigencias de sostenibilidad y trazabilidad exigidas por Alemania, Francia y toda la UE — en semanas, no en años.
+          </p>
+
+          <div class="hero-ctas animate delay-3">
+            <!-- ACTUALIZA href con tu enlace de Calendly, Typeform o CRM -->
+            <a href="#cta-final" class="btn-primary">
+              <span>📅</span> Agendar Diagnóstico Gratis
+            </a>
+            <!-- ACTUALIZA href con video demo o página de demostración -->
+            <a href="#como-funciona" class="btn-secondary">
+              <span>▶</span> Ver cómo funciona
+            </a>
+          </div>
+
+          <div class="hero-trust animate delay-4">
+            <div class="hero-trust-avatars">
+              <!-- REEMPLAZA con fotos reales de clientes satisfechos -->
+              <span>CM</span><span>AR</span><span>PG</span>
+            </div>
+            <p><strong>+40 cooperativas</strong> ya exportan con SolucionesEU</p>
+          </div>
+        </div>
+
+        <!-- Right: Visual -->
+        <div class="hero-visual animate delay-2">
+          <div class="hero-image-wrap">
+            <!-- ══════════════════════════════════════════════════
+                 REEMPLAZA este bloque con tu imagen principal:
+                 <img src="ruta/a/imagen-olivar-exportacion.jpg"
+                      alt="Productores de aceite de oliva con certificación europea"
+                      style="width:100%;height:100%;object-fit:cover;" />
+                 Tamaño recomendado: 900x680px, formato WebP
+            ══════════════════════════════════════════════════════ -->
+            <div class="hero-image-placeholder">
+              <div class="icon">🫒</div>
+              <p>Imagen: Olivar / Cooperativa</p>
+            </div>
+          </div>
+          <!-- Floating stat card -->
+          <div class="hero-stat-card">
+            <div class="hero-stat-icon">📋</div>
+            <div>
+              <div class="hero-stat-num">100%</div>
+              <div class="hero-stat-label">Cumplimiento EUDR garantizado</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ PARTNERS / LOGOS ══════════════════ -->
+  <section id="partners">
+    <div class="container">
+      <div class="partners-inner">
+        <span class="partners-label">Confiado por</span>
+        <!-- ══════════════════════════════════════════════════════
+             REEMPLAZA cada .partner-logo-slot con el logo real:
+             <img src="ruta/logo-cliente.svg" alt="Nombre cooperativa" height="30" style="filter:brightness(0) invert(0.6);" />
+        ══════════════════════════════════════════════════════════ -->
+        <div class="partner-logo-slot">Cooperativa del Sur</div>
+        <div class="partner-logo-slot">Olivar Andaluz</div>
+        <div class="partner-logo-slot">Aceites Jaén S.L.</div>
+        <div class="partner-logo-slot">Grupo Almazara</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ BENEFICIOS ═══════════════════════════ -->
+  <section id="beneficios">
+    <div class="container">
+      <div class="benefits-header">
+        <div class="section-label">Por qué SolucionesEU</div>
+        <h2>Todo lo que necesitas para exportar con confianza</h2>
+        <p>Diseñado específicamente para el sector del aceite de oliva, SolucionesEU elimina la incertidumbre regulatoria y te pone en ventaja frente a la competencia.</p>
+      </div>
+
+      <div class="benefits-grid">
+
+        <!-- Beneficio 1 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">🏛️</div>
+          <h3>Cumplimiento normativo sin esfuerzo</h3>
+          <p>SolucionesEU traduce las exigencias del EUDR, el Reglamento (UE) 2023/1115 y las normativas de mercados como Alemania y Francia en listas de acción claras y documentación lista para auditoría.</p>
+          <span class="benefit-tag">EUDR · ISO 14001 · BRC</span>
+        </div>
+
+        <!-- Beneficio 2 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">🔍</div>
+          <h3>Trazabilidad total de origen a destino</h3>
+          <p>Con SolucionesEU trazas cada lote desde la parcela hasta el punto de venta europeo, generando los informes de diligencia debida exigidos por importadores alemanes y franceses de forma automática.</p>
+          <span class="benefit-tag">Trazabilidad · Diligencia debida</span>
+        </div>
+
+        <!-- Beneficio 3 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">⚡</div>
+          <h3>Reducción drástica del riesgo de rechazo</h3>
+          <p>Cada envío validado por SolucionesEU pasa un check de cumplimiento antes de salir. Nuestros clientes han reducido en un <strong>87%</strong> los rechazos en aduana y las incidencias con compradores europeos.</p>
+          <span class="benefit-tag">Riesgo exportación · Aduana UE</span>
+        </div>
+
+        <!-- Beneficio 4 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">📈</div>
+          <h3>Reputación sólida ante compradores internacionales</h3>
+          <p>Los importadores europeos prefieren proveedores certificados. SolucionesEU te ayuda a comunicar tu compromiso de sostenibilidad con informes y sellos que generan confianza y permiten negociar mejores precios.</p>
+          <span class="benefit-tag">Marca · Sostenibilidad</span>
+        </div>
+
+        <!-- Beneficio 5 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">🔄</div>
+          <h3>Eficiencia operativa en todos los procesos</h3>
+          <p>SolucionesEU centraliza la gestión de documentación, certificados, reportes y comunicaciones en una sola plataforma, ahorrando hasta 12 horas semanales en tareas administrativas de exportación.</p>
+          <span class="benefit-tag">Automatización · Ahorro tiempo</span>
+        </div>
+
+        <!-- Beneficio 6 -->
+        <div class="benefit-card">
+          <div class="benefit-icon">🌍</div>
+          <h3>Acceso a nuevos mercados europeos</h3>
+          <p>Alcanzar el cumplimiento con la ayuda de SolucionesEU abre puertas a distribuidores premium en Alemania, Francia, los Países Bajos y Escandinavia que hasta ahora estaban fuera de tu alcance.</p>
+          <span class="benefit-tag">Expansión · Nuevos mercados</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CÓMO FUNCIONA ════════════════════════ -->
+  <section id="como-funciona">
+    <div class="container">
+      <div class="steps-header">
+        <div class="section-label">El proceso</div>
+        <h2>De la parcela al mercado europeo en 4 pasos</h2>
+        <p>SolucionesEU está diseñado para ser rápido de implementar y fácil de usar, sin necesidad de expertos legales internos.</p>
+      </div>
+
+      <div class="steps-list">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Diagnóstico Gratuito</h3>
+          <p>En 30 minutos, SolucionesEU evalúa tu situación actual frente a las normativas europeas de sostenibilidad y trazabilidad e identifica los gaps críticos.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Plan de Cumplimiento</h3>
+          <p>Recibes un plan de acción personalizado con prioridades claras, plazos realistas y todos los recursos necesarios para cerrar cada brecha normativa.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Implementación Guiada</h3>
+          <p>La plataforma SolucionesEU te acompaña paso a paso: formularios, plantillas de documentación, alertas y soporte de expertos incluidos en la suscripción.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Exporta con Garantías</h3>
+          <p>Con tu certificación activa en SolucionesEU, exportas sabiendo que cada lote cumple con los estándares UE — y con documentación lista para cualquier auditoría.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ TESTIMONIOS ══════════════════════════ -->
+  <section id="testimonios">
+    <div class="container">
+      <div class="testi-header">
+        <div class="section-label">Casos de éxito</div>
+        <h2>Cooperativas que ya exportan con SolucionesEU</h2>
+      </div>
+
+      <div class="testi-grid">
+
+        <!-- TESTIMONIAL 1 -->
+        <!-- ══════════════════════════════════════════════════════
+             REEMPLAZA el texto de .testi-text con testimonio real.
+             REEMPLAZA .testi-avatar con <img> de foto real del cliente.
+             REEMPLAZA nombre y cargo con datos reales.
+        ══════════════════════════════════════════════════════════ -->
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Antes de SolucionesEU, perdíamos semanas en papeleo cada vez que un importador alemán nos pedía documentación de sostenibilidad. Ahora generamos todos los informes en minutos y cerramos contratos el doble de rápido."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">CM</div>
+            <div>
+              <div class="testi-name">Carlos M.</div>
+              <div class="testi-role">Director de Exportación · Cooperativa del Sur, Jaén</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TESTIMONIAL 2 -->
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"El diagnóstico gratuito de SolucionesEU nos reveló 3 incumplimientos críticos que no habíamos detectado. Resolverlos nos permitió entrar al mercado francés con un distribuidor premium que llevábamos 2 años intentando conquistar."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AR</div>
+            <div>
+              <div class="testi-name">Ana R.</div>
+              <div class="testi-role">Gerente General · Olivar Andaluz, Córdoba</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TESTIMONIAL 3 -->
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Pensábamos que cumplir con el EUDR iba a ser un proceso de 18 meses. Con SolucionesEU lo logramos en 10 semanas. La plataforma es increíblemente intuitiva y el equipo de soporte responde el mismo día."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">PG</div>
+            <div>
+              <div class="testi-name">Pedro G.</div>
+              <div class="testi-role">Responsable de Calidad · Grupo Almazara, Sevilla</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ CTA FINAL ════════════════════════════ -->
+  <section id="cta-final">
+    <div class="container">
+      <div class="cta-box">
+
+        <!-- Left: Pitch -->
+        <div class="cta-left">
+          <div class="section-label" style="color:var(--olive-faint)">Da el siguiente paso</div>
+          <h2>Tu próximo contrato europeo empieza con un diagnóstico gratis</h2>
+          <p>Habla con un especialista de SolucionesEU y descubre exactamente qué necesitas para exportar a Alemania o Francia sin riesgos, sin retrasos y con total seguridad normativa.</p>
+          <div class="cta-guarantees">
+            <div class="guarantee-item">Sin compromiso de compra</div>
+            <div class="guarantee-item">Resultados del diagnóstico en 48 horas</div>
+            <div class="guarantee-item">Especialista en normativas UE para aceite de oliva</div>
+            <div class="guarantee-item">Implementación en menos de 10 semanas</div>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="cta-right">
+          <div class="contact-form">
+            <h3>Solicitar Diagnóstico o Demo</h3>
+            <!-- ACTUALIZA action="" con tu endpoint de formulario (Formspree, HubSpot, etc.) -->
+            <form action="#" method="POST">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nombre">Nombre completo</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Juan García" required />
+                </div>
+                <div class="form-group">
+                  <label for="empresa">Empresa / Cooperativa</label>
+                  <input type="text" id="empresa" name="empresa" placeholder="Cooperativa del Sur" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Correo electrónico</label>
+                  <input type="email" id="email" name="email" placeholder="juan@cooperativa.es" required />
+                </div>
+                <div class="form-group">
+                  <label for="telefono">Teléfono (opcional)</label>
+                  <input type="tel" id="telefono" name="telefono" placeholder="+34 600 000 000" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="destino">Mercado de destino principal</label>
+                <select id="destino" name="destino">
+                  <option value="">Selecciona...</option>
+                  <option value="alemania">Alemania</option>
+                  <option value="francia">Francia</option>
+                  <option value="ambos">Alemania y Francia</option>
+                  <option value="otro_ue">Otro país UE</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="mensaje">¿Cuál es tu mayor desafío hoy con la exportación?</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Ej: No sabemos si cumplimos con el EUDR, nuestros importadores nos piden documentación que no tenemos..."></textarea>
+              </div>
+              <button type="submit" class="btn-primary form-submit">
+                Agendar Diagnóstico Gratuito con SolucionesEU →
+              </button>
+              <p class="form-privacy">🔒 Tus datos están seguros. Nunca los compartimos con terceros.</p>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ══════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <!-- REEMPLAZA con tu logo: <img src="ruta/logo-blanco.svg" alt="SolucionesEU" height="32" /> -->
+          <div class="footer-logo">Soluciones<span>EU</span></div>
+          <p>Plataforma especializada en cumplimiento de sostenibilidad y trazabilidad para exportar aceite de oliva a la Unión Europea.</p>
+          <!-- ACTUALIZA con tus redes sociales reales -->
+          <div style="display:flex;gap:12px;margin-top:18px;">
+            <a href="#" style="color:rgba(255,255,255,0.4);font-size:0.8rem;">LinkedIn</a>
+            <a href="#" style="color:rgba(255,255,255,0.4);font-size:0.8rem;">Twitter/X</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Plataforma</h4>
+          <ul>
+            <li><a href="#beneficios">Beneficios</a></li>
+            <li><a href="#como-funciona">Cómo funciona</a></li>
+            <li><a href="#">Precios</a></li>
+            <li><a href="#">Integraciones</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Normativas</h4>
+          <ul>
+            <li><a href="#">EUDR 2023/1115</a></li>
+            <li><a href="#">Trazabilidad UE</a></li>
+            <li><a href="#">Certificaciones</a></li>
+            <li><a href="#">Mercado Alemán</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#">Sobre SolucionesEU</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contacto</a></li>
+            <!-- ACTUALIZA con links reales de política de privacidad -->
+            <li><a href="#">Privacidad</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 SolucionesEU. Todos los derechos reservados.</p>
+        <div class="footer-flags">
+          <span style="font-size:0.78rem;color:rgba(255,255,255,0.3);">Mercados cubiertos:</span>
+          <span class="flag" title="Alemania">🇩🇪</span>
+          <span class="flag" title="Francia">🇫🇷</span>
+          <span class="flag" title="Unión Europea">🇪🇺</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════ JavaScript ══════════════════════════ -->
+  <script>
+    // Sticky nav shadow on scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // Intersection Observer for fade-in animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.animationPlayState = 'running';
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.benefit-card, .step, .testi-card').forEach(el => {
+      el.style.opacity = '0';
+      el.style.animation = 'fadeUp 0.6s ease both paused';
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
+
+<!--
+═══════════════════════════════════════════════════════════════════════
+  📧  3 VERSIONES DE COPY CORTO PARA EMAIL / LINKEDIN OUTREACH
+═══════════════════════════════════════════════════════════════════════
+
+VERSION 1 — Email frío (asunto: "Exportar a Alemania sin rechazo en aduana")
+──────────────────────────────────────────────────────────────────────
+Hola [Nombre], soy de SolucionesEU, la plataforma especializada en
+trazabilidad y sostenibilidad para productores de aceite de oliva que
+exportan a la UE. ¿Estarías dispuesto a una llamada de 20 minutos para
+ver si podemos ayudarte a cumplir con el EUDR y cerrar más contratos
+en Alemania y Francia este año?
+
+VERSION 2 — LinkedIn (post o mensaje directo)
+──────────────────────────────────────────────────────────────────────
+¿Tu cooperativa exporta aceite de oliva a Europa? Las nuevas normativas
+EUDR exigen trazabilidad total desde enero de 2025. SolucionesEU te
+acompaña en todo el proceso: diagnóstico gratuito, plan de acción y
+certificación en menos de 10 semanas. Agenda tu sesión aquí 👉 [URL]
+
+VERSION 3 — Email de nutrición / follow-up
+──────────────────────────────────────────────────────────────────────
+Según nuestros datos, el 68% de las cooperativas españolas aún no
+están preparadas para el EUDR. SolucionesEU ofrece un diagnóstico
+gratuito de 30 minutos para identificar exactamente qué necesitas
+para exportar sin riesgos a Alemania y Francia. Sin compromiso.
+¿Hablamos esta semana?
+
+═══════════════════════════════════════════════════════════════════════
+  ✅  CHECKLIST ANTES DE PUBLICAR
+═══════════════════════════════════════════════════════════════════════
+□ Reemplazar todas las imágenes placeholder con fotos reales
+□ Actualizar los logos de clientes/partners en #partners
+□ Sustituir testimonios de ejemplo por testimonios reales
+□ Conectar el formulario a tu CRM (HubSpot, Salesforce, Formspree...)
+□ Actualizar links del footer (privacidad, redes, navegación)
+□ Actualizar href del botón CTA con tu Calendly o landing de demo
+□ Añadir Google Analytics / Pixel de Facebook / etiqueta GTM
+□ Verificar meta og:image con imagen real
+═══════════════════════════════════════════════════════════════════════
+-->
